@@ -1,5 +1,5 @@
 {
-  "originHash" : "ef8178fc74b3499b03fa201c7d2df45fb406f67be3168c86bcd02527ee3d7105",
+  "originHash" : "cf9e84e5bc2f3f56325b13b6649f04f0dbb85e29142d12e47e7573c52c8f46e1",
   "pins" : [
     {
       "identity" : "commander",
@@ -13,10 +13,10 @@
     {
       "identity" : "csqlite",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/stephencelis/CSQLite",
+      "location" : "https://github.com/jberkel/CSQLite",
       "state" : {
-        "revision" : "3fecd9f88f50c3a9baf3456e7d4af1b16e71dc23",
-        "version" : "3.53.4"
+        "revision" : "f76209818f69b30eb85bb2fb9833f5374dd6f2cb",
+        "version" : "3.54.0"
       }
     },
     {
@@ -24,8 +24,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/openclaw/imsg.git",
       "state" : {
-        "revision" : "03659362796f995b4b13c6299306b1a5b537846d",
-        "version" : "0.22.0"
+        "revision" : "0e33c878a75eab03b5e7cee8061bef40234bacbf",
+        "version" : "0.22.1"
       }
     },
     {
@@ -42,8 +42,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/stephencelis/SQLite.swift.git",
       "state" : {
-        "revision" : "4114679379eeb4538638f49ec14e1854dd9cf73c",
-        "version" : "0.17.0"
+        "revision" : "d89a552d616700b566a6d237a41f2895b80eed5a",
+        "version" : "0.18.0"
       }
     }
   ],

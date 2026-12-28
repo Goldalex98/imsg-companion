@@ -1,5 +1,5 @@
 {
-  "originHash" : "cf9e84e5bc2f3f56325b13b6649f04f0dbb85e29142d12e47e7573c52c8f46e1",
+  "originHash" : "6643f039586c97b66f3f693cba93488547197a32b1a76404ddfcf312f228900d",
   "pins" : [
     {
       "identity" : "commander",
@@ -24,8 +24,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/openclaw/imsg.git",
       "state" : {
-        "revision" : "0e33c878a75eab03b5e7cee8061bef40234bacbf",
-        "version" : "0.22.1"
+        "revision" : "44083727c6179bd30695b5180ea09c42aec21117",
+        "version" : "0.22.3"
       }
     },
     {
